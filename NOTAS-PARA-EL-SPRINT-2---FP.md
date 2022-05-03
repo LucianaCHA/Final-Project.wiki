@@ -4,10 +4,10 @@
 ## QUÉ DEBERÍAMOS TENER LISTO PARA LA PRÓXIMA DEMO?
 
 ### * Proteger ruta login 
-*Vista Administrador 
-* Pasarela de pagos 
-*Formularios validados en back y front  
-*subir comics del user? *Módulo de lectura
+###*Vista Administrador 
+###* Pasarela de pagos 
+###*Formularios validados en back y front  
+###*subir comics del user? *Módulo de lectura
 
 ## Feedback y recomendaciones del PO
 
