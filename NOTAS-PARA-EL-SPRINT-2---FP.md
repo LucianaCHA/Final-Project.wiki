@@ -7,7 +7,8 @@
 ### * Vista Administrador 
 ### * Pasarela de pagos 
 ### * Formularios validados en back y front  
-### * subir comics del user? *Módulo de lectura
+### * Subir comics del user? *Módulo de lectura
+### *  MAILING Nodemailer 
 
 ## Feedback y recomendaciones del PO
 
